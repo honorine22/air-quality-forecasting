@@ -26,7 +26,7 @@ def build_comprehensive_features(df_input, is_train=True):
     df['month_cos'] = np.cos(2 * np.pi * months / 12)
     
     # Rolling Weather Metrics (local context)
-    for col in ['TEMP', 'DEWP', 'PRES', 'Iws']:\
+    for col in ['TEMP', 'DEWP', 'PRES', 'Iws']:
         for w in [6, 12, 24]:
             df[f'{col}_roll_mean_{w}'] = df[col].rolling(window=w).mean().ffill().bfill()
             df[f'{col}_roll_std_{w}'] = df[col].rolling(window=w).std().ffill().bfill()
