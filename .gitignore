@@ -1,0 +1,74 @@
+# Large data files - exclude from version control
+train.csv
+test.csv
+sample_submission.csv
+
+# Generated output files
+submission_improved.csv
+experiment_log.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Model and training artifacts
+*.h5
+*.hdf5
+*.pb
+*.pkl
+*.pickle
+checkpoint/
+logs/
+models/
+
+# TensorFlow/Keras
+*.ckpt
+*.index
+*.meta
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables
+.env
+.env.local
