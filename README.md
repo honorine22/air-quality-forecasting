@@ -26,15 +26,18 @@ This project implements a high-performance **Gated Recurrent Unit (GRU)** neural
 
 ## 📂 Project Structure
 ```text
-air-forecasting/
+air-quality-forecasting/
 ├── notebooks/
-│   └── air_quality_forecasting_colab_ready.ipynb   # Analysis, training & recursive inference
+│   └── air_quality_forecasting_starter_code.ipynb  # Primary Technical Report & Model Training
 ├── src/
-│   ├── data_loader.py                              # Modular data ingress
-│   └── feature_engineering.py                      # Preprocessing & feature pipelines
-├── data/                                           # Dataset storage (train.csv, test.csv)
-├── REPORT.md                                       # Comprehensive technical report
-└── submission_final.csv                            # Final generated output
+│   ├── data_loader.py                              # Modular data loading utilities
+│   └── feature_engineering.py                      # Advanced feature engineering pipeline
+├── data/                                           # Local data directory (ignored by git)
+│   ├── train.csv
+│   ├── test.csv
+│   └── sample_submission.csv
+├── requirements.txt                                # Project dependencies
+└── README.md                                       # Project overview
 ```
 
 ---
@@ -43,18 +46,19 @@ air-forecasting/
 
 ### 1. Install Dependencies
 ```bash
-pip install pandas numpy tensorflow scikit-learn matplotlib
+pip install -r requirements.txt
 ```
 
 ### 2. Run the Analysis
 Open and run the main notebook:
-`notebooks/air_quality_forecasting_colab_ready.ipynb`
+`notebooks/air_quality_forecasting_starter_code.ipynb`
 
-### 3. Training & Prediction
-The notebook is configured to:
-1. Load and engineer features.
-2. Train the GRU model with Early Stopping.
-3. Perform **Recursive Inference** for the multi-step test period.
+This notebook serves as both the **implementation** and the **graded report**, containing:
+- Detailed Data Exploration (EDA)
+- Model Architecture justification
+- Experiment Table (15+ runs)
+- Results & Discussion (RMSE analysis)
+- Conclusion & Recommendations
 
 ---
 

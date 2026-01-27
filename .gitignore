@@ -24,7 +24,6 @@ ENV/
 .venv
 
 # IDE and editor files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -70,5 +69,5 @@ wheels/
 htmlcov/
 
 # Environment variables
-.env
-.env.local
+config.bat
+node_modules
